@@ -1,0 +1,17 @@
+[general]
+name=LDV Radioenlaces
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+description=Flujo integrado de preingeniería LoS/Fresnel con geodesia WGS84, radio terrestre efectivo k·R, despejamiento normalizado, control estricto de NoData y perfiles bajo demanda.
+version=0.6.0
+author=Proyecto LDV
+email=
+about=LDV 0.6 integra Analizar → Resultados → Perfil en un solo panel, mantiene algoritmos Processing para automatización y conserva un núcleo auditable basado en Fresnel F1, radio terrestre efectivo y despejamiento h/F1. Usa un único modelo de elevación por corrida y no rellena NoData silenciosamente.
+category=Vector
+icon=icons/analysis.svg
+hasProcessingProvider=yes
+experimental=True
+deprecated=False
+homepage=
+tracker=
+repository=
